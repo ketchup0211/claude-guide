@@ -382,7 +382,7 @@ footer{background:var(--navy-deep);border-top:3px solid var(--navy);margin-top:2
       <p>아래 문장을 보내 보세요.</p>
       <div class="prompt"><p>할 일 목록 프로그램이 무엇인지 컴퓨터를 잘 모르는 사람에게 설명해 줘. 전문 용어 없이 세 문장으로 써 줘.</p></div>
       <p>답을 받으면 확인해 보세요.</p>
-      <ul class="check"><li>무슨 뜻인지 이해됐나요?</li><li>정말 세 문장인가요?</li><li>어려운 말이 남아 있나요?</li></ul>
+      <ul class="check"><li>무슨 뜻인지 이해됐나요?</li><li>정말 세 문장인가요?</li><li>어려운 말 없이 이해됐나요?</li></ul>
       <p>어렵다면 같은 대화에서 이렇게 보내면 돼요.</p>
       <div class="prompt"><p>일상적인 예를 들어 더 쉽게 설명해 줘.</p></div>
     </div>
@@ -725,8 +725,6 @@ footer{background:var(--navy-deep);border-top:3px solid var(--navy);margin-top:2
   <div class="foot">
     <p class="made">이 사이트는 Claude Code를 활용한 참이의 바이브 코딩으로 만들어졌어요.</p>
     <p>GitHub: <a href="https://github.com/ketchup0211" target="_blank" rel="noopener">github.com/ketchup0211</a></p>
-    <p>이 사이트의 내용에 대해 궁금한 점이 있다면 언제든 <a id="mail" href="#">메일 주소 불러오는 중…</a>로 연락 주세요.</p>
-    <noscript><p>메일 주소를 보려면 자바스크립트를 켜 주세요.</p></noscript>
     <p>작성일 2026년 12월 18일</p>
     <p class="small">이 사이트는 개인 학습 자료이며 Anthropic의 공식 사이트가 아니에요. Claude는 Anthropic의 서비스예요.</p>
   </div>
@@ -790,11 +788,6 @@ footer{background:var(--navy-deep);border-top:3px solid var(--navy);margin-top:2
   });
   document.getElementById('genReset').addEventListener('click',function(){i=0;picked=[];msg.textContent='';render()});
   render();
-
-  /* 이메일: 주소를 나눠 두었다가 화면에서만 합쳐요 (스팸 수집 방지) */
-  var m=document.getElementById('mail');
-  var u=['117179','akcld'].join('').split('').reverse().join(''), d=['moc','.','liamg'].join('').split('').reverse().join('');
-  var addr=u+'@'+d; m.href='mailto:'+addr; m.textContent=addr;
 
   /* 목차 (휴대폰) */
   var toc=document.getElementById('toc'),tb=document.getElementById('tocBtn');
